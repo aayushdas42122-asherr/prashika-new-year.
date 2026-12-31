@@ -3,42 +3,33 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090009">
+<meta name="theme-color" content="#170817">
+<meta name="description" content="A little New Year surprise made for Prashika.">
 <title>For Prashika 💗</title>
 <style>
-:root{--pink:#ff168d;--hot:#ff39b7;--deep:#090009;--panel:rgba(30,0,25,.72);--white:#fff2fb}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#3b0730 0%,#140014 38%,#050006 100%);color:var(--white);font-family:Georgia,serif;overflow-x:hidden}
-#sky{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}.particle{position:absolute;bottom:-40px;color:#ff4db7;text-shadow:0 0 8px #ff168d,0 0 22px #ff168d;animation:rise linear infinite;opacity:.8}.spark{position:absolute;width:3px;height:3px;border-radius:50%;background:#ffd6f0;box-shadow:0 0 10px 3px #ff39b7;animation:twinkle 2s infinite alternate}
-@keyframes rise{to{transform:translateY(-115vh) rotate(360deg);opacity:0}}@keyframes twinkle{from{opacity:.15;transform:scale(.6)}to{opacity:1;transform:scale(1.6)}}@keyframes pulse{50%{text-shadow:0 0 8px #ff168d,0 0 35px #ff168d,0 0 65px #ff168d}}@keyframes enter{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes glow{50%{box-shadow:0 0 28px #ff168d, inset 0 0 15px #ff168d}}
-main{position:relative;z-index:1;max-width:850px;margin:auto;padding:22px 16px 80px}.screen{display:none;min-height:90vh;align-items:center;justify-content:center;flex-direction:column;text-align:center;animation:enter .8s ease}.screen.active{display:flex}.eyebrow{letter-spacing:4px;text-transform:uppercase;color:#ff8bce;font:11px Arial,sans-serif}.glow{color:#fff;text-shadow:0 0 8px #ff168d,0 0 24px #ff168d,0 0 48px #a90064;animation:pulse 3s infinite}h1{font-size:clamp(42px,11vw,82px);line-height:1.02;margin:16px 0}h2{font-size:clamp(30px,7vw,48px);margin:12px 0 22px}.sub{font:15px/1.7 Arial,sans-serif;color:#f4c6e3;max-width:570px}.btn{border:1px solid #ff66c0;color:white;background:linear-gradient(135deg,#ff168d,#8d005d);padding:14px 24px;border-radius:30px;font-weight:bold;letter-spacing:1px;box-shadow:0 0 18px #ff168d88;cursor:pointer;margin:8px;transition:.25s}.btn:active{transform:scale(.95)}.btn:hover{box-shadow:0 0 30px #ff168d;transform:translateY(-2px)}.panel{background:var(--panel);border:1px solid #ff4db766;border-radius:24px;padding:25px;box-shadow:0 0 35px #ff168d25,inset 0 0 25px #ff168d0c;backdrop-filter:blur(12px);width:min(100%,650px)}.nav{position:sticky;top:8px;z-index:5;display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin:5px auto 15px}.nav button{background:#210019cc;border:1px solid #a72b76;color:#ffd9ef;border-radius:20px;padding:9px 13px;font-size:12px}.nav button:hover{background:#a00061}.count{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}.unit{min-width:72px;padding:14px 10px;border:1px solid #ff4db7;border-radius:16px;background:#21001c;box-shadow:0 0 18px #ff168d55}.unit strong{display:block;font: bold 30px Arial;color:#fff;text-shadow:0 0 12px #ff168d}.unit small{font:10px Arial;letter-spacing:2px;color:#ff9ad3}.letter{font-size:18px;line-height:1.9;text-align:left;color:#ffe2f2;white-space:pre-line}.music{display:flex;align-items:center;gap:14px;text-align:left;margin:12px 0;padding:15px;border:1px solid #ff4db766;border-radius:18px;background:#160011}.disc{width:52px;height:52px;border-radius:50%;background:radial-gradient(circle,#ffb3df 0 8%,#ff168d 10% 35%,#210019 37% 100%);box-shadow:0 0 18px #ff168d;flex:none;animation:spin 6s linear infinite}.disc.paused{animation-play-state:paused}@keyframes spin{to{transform:rotate(360deg)}}.music h3{margin:0 0 5px;font-size:17px}.music p{margin:0;color:#dba7c9;font:11px Arial}.music button{margin-left:auto;border-radius:50%;width:42px;height:42px;background:#ff168d;border:0;color:white;font-size:18px}.bar{height:4px;background:#542044;border-radius:5px;margin-top:10px;overflow:hidden}.bar i{display:block;width:0;height:100%;background:#ff73c8}.gift{font-size:80px;filter:drop-shadow(0 0 20px #ff168d);animation:pulse 2s infinite}.footer{font:11px Arial;color:#b77a9f;margin-top:28px}.hidden{display:none!important}
+:root{--bg:#100711;--panel:#211222;--pink:#ff75b9;--light:#ffe8f3;--muted:#d8b8ca;--line:#75405d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;background:linear-gradient(145deg,#291126 0%,#120913 48%,#08070c 100%);color:var(--light);font-family:Georgia,serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#ffc4df 1px,transparent 1.5px),radial-gradient(#ff75b9 1px,transparent 1.5px);background-size:53px 53px,89px 89px;background-position:0 0,22px 31px}
+main{position:relative;width:min(100% - 28px,760px);margin:auto;padding:14px 0 48px}.nav{position:sticky;top:8px;z-index:3;display:flex;justify-content:center;flex-wrap:wrap;gap:7px;padding:8px 0 14px}.nav button{font:13px Arial,sans-serif;color:var(--light);background:#251426;border:1px solid #70405b;border-radius:22px;padding:10px 14px;cursor:pointer}.nav button:focus-visible,.btn:focus-visible{outline:2px solid white;outline-offset:3px}.screen{display:none;min-height:78vh;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:24px 4px;animation:fade .35s ease}.screen.active{display:flex}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.eyebrow{font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#f5a5ca}.hero{font-size:clamp(48px,12vw,86px);line-height:1.02;margin:17px 0;color:#fff0f8;text-shadow:0 0 20px #ff5ba5a8}.heading{font-size:clamp(32px,8vw,49px);margin:12px 0 22px;color:#fff0f8;text-shadow:0 0 16px #e34d91a0}.sub{max-width:560px;color:var(--muted);font:15px/1.75 Arial,sans-serif}.btn{display:inline-block;margin:9px 5px;padding:14px 22px;border:1px solid #ff9ac9;border-radius:28px;background:linear-gradient(135deg,#d72c7a,#81204f);color:white;font-weight:bold;letter-spacing:.5px;cursor:pointer}.btn:active{transform:scale(.98)}.panel{width:min(100%,620px);padding:24px;border:1px solid #75405d;border-radius:22px;background:#211522;box-shadow:0 12px 34px #0005}.letter{text-align:left;white-space:pre-line;font-size:17px;line-height:1.85;color:#ffe6f1}.count{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:20px 0}.unit{min-width:75px;padding:15px 9px;border:1px solid #9b4c75;border-radius:15px;background:#29182a}.unit strong{display:block;font:bold 29px Arial,sans-serif;color:white}.unit small{font:10px Arial,sans-serif;letter-spacing:1.5px;color:#f5a5ca}.gift{font-size:76px;margin:8px 0;filter:drop-shadow(0 0 12px #ff75b9)}.secret{color:#ffb8d7;font-size:20px;line-height:1.6;margin:18px 0 0}.footer{font:12px Arial,sans-serif;color:#b990a7;margin-top:25px}.hidden{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div id="sky"></div>
 <main>
-<div class="nav hidden" id="nav">
-<button onclick="show('home')">Home</button><button onclick="show('countdown')">Countdown</button><button onclick="show('letter')">Letter</button><button onclick="show('music')">Music</button><button onclick="show('surprise')">Surprise</button>
-</div>
+<nav class="nav hidden" id="nav" aria-label="Website sections">
+<button type="button" onclick="showSection('home')">Home</button><button type="button" onclick="showSection('countdown')">Countdown</button><button type="button" onclick="showSection('letter')">Letter</button><button type="button" onclick="showSection('surprise')">Surprise</button>
+</nav>
 <section class="screen active" id="welcome">
-<div class="eyebrow">A little universe made for you</div>
-<h1 class="glow">Prashika</h1><p class="sub">A midnight full of little stars, bright hearts and a new year waiting for us.</p>
-<button class="btn" onclick="unlock()">ENTER MY LITTLE WORLD 💗</button>
-<p class="footer">Tap to begin your surprise</p>
+<div class="eyebrow">A little universe made for you</div><h1 class="hero">Prashika 💗</h1><p class="sub">A midnight full of little stars, warm wishes and a new year waiting for you.</p><button class="btn" type="button" onclick="enterWorld()">ENTER MY LITTLE WORLD 💗</button><p class="footer">A small surprise, made with love</p>
 </section>
 <section class="screen" id="home">
-<div class="eyebrow">31 December · A new chapter</div><h1 class="glow">Happy New Year<br>Prashika 💗</h1>
-<p class="sub">May this year bring you gentle mornings, beautiful surprises and countless reasons to smile. Here's a little world made with love.</p>
-<button class="btn" onclick="show('countdown')">SEE THE COUNTDOWN ✨</button>
-<button class="btn" onclick="show('letter')">OPEN YOUR LETTER 💌</button>
+<div class="eyebrow">31 December · A new chapter</div><h1 class="hero">Happy New Year<br>Prashika 💗</h1><p class="sub">May this year bring you gentle mornings, beautiful surprises and countless reasons to smile. Here's a little world made with love.</p><button class="btn" type="button" onclick="showSection('countdown')">SEE THE COUNTDOWN ✨</button><button class="btn" type="button" onclick="showSection('letter')">OPEN YOUR LETTER 💌</button>
 </section>
 <section class="screen" id="countdown">
-<div class="eyebrow">The next chapter begins in</div><h2 class="glow">Until 2027 ✨</h2>
-<div class="count"><div class="unit"><strong id="days">00</strong><small>DAYS</small></div><div class="unit"><strong id="hours">00</strong><small>HOURS</small></div><div class="unit"><strong id="mins">00</strong><small>MINUTES</small></div><div class="unit"><strong id="secs">00</strong><small>SECONDS</small></div></div>
-<p class="sub" id="countmsg">Every second brings a new beginning.</p><button class="btn" onclick="show('letter')">A LETTER FOR YOU 💗</button>
+<div class="eyebrow">The next chapter begins in</div><h2 class="heading">Until 2027 ✨</h2><div class="count"><div class="unit"><strong id="days">00</strong><small>DAYS</small></div><div class="unit"><strong id="hours">00</strong><small>HOURS</small></div><div class="unit"><strong id="mins">00</strong><small>MINUTES</small></div><div class="unit"><strong id="secs">00</strong><small>SECONDS</small></div></div><p class="sub" id="countmsg">Every second brings a new beginning.</p><button class="btn" type="button" onclick="showSection('letter')">A LETTER FOR YOU 💗</button>
 </section>
 <section class="screen" id="letter">
-<div class="eyebrow">A note from my heart</div><h2 class="glow">To Prashika 💌</h2>
-<div class="panel letter">Dear Prashika,
+<div class="eyebrow">A note from my heart</div><h2 class="heading">To Prashika 💌</h2><div class="panel letter">Dear Prashika,
 
 As another year begins, I just want you to know how precious you are to me. Thank you for the little moments, the laughter, the conversations and the comfort your presence brings.
 
@@ -51,35 +42,19 @@ Here's to new memories, little adventures and another year of us cheering each o
 Happy New Year, Prashika. 💗
 
 With love,
-Aayush</div>
-<button class="btn" onclick="show('music')">PLAY OUR SONGS 🎵</button>
-</section>
-<section class="screen" id="music">
-<div class="eyebrow">Two songs · A little feeling</div><h2 class="glow">Our little playlist 🎧</h2>
-<div class="panel">
-<div class="music"><div class="disc" id="disc0"></div><div style="flex:1"><h3>Until I Found You</h3><p>Stephen Sanchez</p><div class="bar"><i id="bar0"></i></div></div><button id="play0" onclick="toggle(0)">▶</button></div>
-<div class="music"><div class="disc" id="disc1"></div><div style="flex:1"><h3>Hijo de la Luna</h3><p>Mecano · Reimagined version</p><div class="bar"><i id="bar1"></i></div></div><button id="play1" onclick="toggle(1)">▶</button></div>
-<p class="sub" style="font-size:11px">Use the play buttons to listen. Only one track plays at a time.</p>
-</div><button class="btn" onclick="show('surprise')">ONE LAST SURPRISE 🎁</button>
+Aayush</div><button class="btn" type="button" onclick="showSection('surprise')">ONE LAST SURPRISE 🎁</button>
 </section>
 <section class="screen" id="surprise">
-<div class="eyebrow">Just for you</div><div class="gift">🎁</div><h2 class="glow">A little wish for you</h2>
-<div class="panel"><p class="sub">May your 2027 sparkle brighter than every star in this little universe. Keep shining, Prashika. 💗</p><button class="btn" onclick="reveal()">TAP TO REVEAL ✨</button><p id="secret" class="glow hidden">You make ordinary moments feel special. Happy New Year! 💗</p></div>
-<button class="btn" onclick="show('home')">START AGAIN ↻</button>
+<div class="eyebrow">Just for you</div><div class="gift" aria-hidden="true">🎁</div><h2 class="heading">A little wish for you</h2><div class="panel"><p class="sub">May your 2027 sparkle brighter than every star in this little universe. Keep shining, Prashika. 💗</p><button class="btn" type="button" onclick="revealMessage()">TAP TO REVEAL ✨</button><p id="secret" class="secret hidden">You make ordinary moments feel special. Happy New Year! 💗</p></div><button class="btn" type="button" onclick="showSection('home')">START AGAIN ↻</button>
 </section>
 </main>
-<audio id="track0" preload="metadata" src="until-i-found-you.mp3"></audio>
-<audio id="track1" preload="metadata" src="hijo-de-la-luna.mp3"></audio>
 <script>
-const sky=document.getElementById('sky');
-for(let i=0;i<32;i++){let e=document.createElement('span');e.className='particle';e.textContent=['♥','♡','✦'][i%3];e.style.left=Math.random()*100+'%';e.style.fontSize=(12+Math.random()*22)+'px';e.style.animationDuration=(9+Math.random()*14)+'s';e.style.animationDelay=(-Math.random()*20)+'s';sky.appendChild(e)}
-for(let i=0;i<55;i++){let e=document.createElement('span');e.className='spark';e.style.left=Math.random()*100+'%';e.style.top=Math.random()*100+'%';e.style.animationDelay=Math.random()*3+'s';sky.appendChild(e)}
-let unlocked=false;function unlock(){unlocked=true;document.getElementById('nav').classList.remove('hidden');show('home')}
-function show(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo({top:0,behavior:'smooth'})}
-function countdown(){let t=new Date('2027-01-01T00:00:00').getTime()-Date.now();if(t<=0){['days','hours','mins','secs'].forEach(x=>document.getElementById(x).textContent='00');document.getElementById('countmsg').textContent='Happy New Year 2027, Prashika! 💗';return}let d=Math.floor(t/86400000),h=Math.floor(t/3600000)%24,m=Math.floor(t/60000)%60,s=Math.floor(t/1000)%60;document.getElementById('days').textContent=String(d).padStart(2,'0');document.getElementById('hours').textContent=String(h).padStart(2,'0');document.getElementById('mins').textContent=String(m).padStart(2,'0');document.getElementById('secs').textContent=String(s).padStart(2,'0')}
-setInterval(countdown,1000);countdown();
-function toggle(n){let a=document.getElementById('track'+n);if(a.paused){document.querySelectorAll('audio').forEach((x,i)=>{if(i!==n)x.pause()});a.play().catch(()=>alert('Audio could not play. Check that the MP3 file is beside index.html.'));document.getElementById('play'+n).textContent='Ⅱ';document.getElementById('disc'+n).classList.remove('paused')}else{a.pause();document.getElementById('play'+n).textContent='▶';document.getElementById('disc'+n).classList.add('paused')}}
-[0,1].forEach(n=>{let a=document.getElementById('track'+n);a.addEventListener('timeupdate',()=>{if(a.duration)document.getElementById('bar'+n).style.width=(a.currentTime/a.duration*100)+'%'});a.addEventListener('ended',()=>{document.getElementById('play'+n).textContent='▶';document.getElementById('disc'+n).classList.add('paused')})});
-function reveal(){document.getElementById('secret').classList.toggle('hidden')}
+const sections=['welcome','home','countdown','letter','surprise'];
+function showSection(id){sections.forEach(name=>document.getElementById(name).classList.toggle('active',name===id));window.scrollTo(0,0)}
+function enterWorld(){document.getElementById('nav').classList.remove('hidden');showSection('home')}
+function revealMessage(){document.getElementById('secret').classList.toggle('hidden')}
+function updateCountdown(){const target=new Date('2027-01-01T00:00:00').getTime();const remaining=target-Date.now();if(remaining<=0){['days','hours','mins','secs'].forEach(id=>document.getElementById(id).textContent='00');document.getElementById('countmsg').textContent='Happy New Year 2027, Prashika! 💗';return}const values={days:Math.floor(remaining/86400000),hours:Math.floor(remaining/3600000)%24,mins:Math.floor(remaining/60000)%60,secs:Math.floor(remaining/1000)%60};Object.entries(values).forEach(([id,value])=>document.getElementById(id).textContent=String(value).padStart(2,'0'))}
+updateCountdown();setInterval(updateCountdown,1000);
 </script>
-</body></html>
+</body>
+</html>
